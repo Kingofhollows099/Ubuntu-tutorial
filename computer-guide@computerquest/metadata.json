@@ -1,0 +1,7 @@
+{
+    "uuid": "computer-guide@computerquest",
+    "name": "Computer Guide",
+    "description": "A friendly companion for first-time Ubuntu users.",
+    "shell-version": ["50"],
+    "url": "https://github.com/kingofhollows099/computer-quest"
+}

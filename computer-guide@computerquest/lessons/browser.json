@@ -1,0 +1,33 @@
+{
+    "id": "browser-basics",
+    "title": "Your Browser",
+    "trigger": { "type": "app-open", "appId": "librewolf.desktop" },
+    "advancesTo": "scam-safety",
+    "pages": [
+        {
+            "text": "Hi, it's Nova again!\n\nThis is LibreWolf, your web browser. It works a lot like what you're used to -- but a few things about it are worth knowing."
+        },
+        {
+            "text": "See that little puzzle-piece icon near the address bar? That opens your extensions.\n\nExtensions are small add-ons that give your browser new abilities -- blocking ads, checking spelling, managing passwords, and more."
+        },
+        {
+            "text": "Only install extensions from sources you trust. An extension can see a lot of what you do in your browser, so it's worth being a little picky about which ones you add."
+        },
+        {
+            "text": "Got a lot of tabs open? Try grouping them.\n\nRight-click a tab and look for an option to add it to a group -- you can name the group and color its tabs, so related tabs (like everything for one project) stay visually together instead of turning into one long unreadable row."
+        },
+        {
+            "text": "You'll also see an icon for Proton Pass in the toolbar -- that's your password manager. Click it to unlock it with your master password."
+        },
+        {
+            "text": "When you're creating an account somewhere, Proton Pass can generate a strong password for you and remember it -- so you never have to come up with one yourself or type it in again."
+        },
+        {
+            "text": "Here's the important part: use a different password for every single site.\n\nIf one website ever gets hacked and your password leaks, reusing that same password elsewhere means every other account using it is now at risk too. A password manager makes using a different one everywhere actually realistic, since it remembers them all for you."
+        },
+        {
+            "text": "That's the basics! There's one more thing worth knowing before it comes up on its own -- how to spot a scam before it fools you."
+        }
+    ]
+}
+

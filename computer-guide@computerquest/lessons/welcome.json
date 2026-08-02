@@ -1,0 +1,27 @@
+{
+    "id": "welcome",
+    "title": "Meet Nova",
+    "trigger": { "type": "onboarding", "order": 1 },
+    "pages": [
+        {
+            "text": "Hi! I'm Nova, here to help you on your way to greatness - no doubt about that (hehe, harry potter ref).\n\nI'm here to help you learn how to use your first computer (No, chromebooks don't count).\n\nI'll explain some things, guide you through others, and hopefully be at lest somewhat helpful"
+        },
+        {
+            "text": "Before we continue, try moving me around!\n\nClick and drag my name at the top of this window.",
+            "requires": "drag"
+        },
+        {
+            "text": "Great job! You moved me around.\n\nYou can place me wherever is comfortable while you learn."
+        },
+        {
+            "text": "My icon at the top of your screen is how you control me.\n\nTry clicking my icon to hide me. Click it again to bring me back.",
+            "requires": "toggle"
+        },
+        {
+            "text": "You can hide me when you don't need help and bring me back whenever you do."
+        },
+        {
+            "text": "Good good :)\n\nNow that we're introduced, lets move on."
+        }
+    ]
+}

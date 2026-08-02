@@ -1,0 +1,20 @@
+{
+    "id": "settings-intro",
+    "title": "Where the Controls Live",
+    "trigger": { "type": "onboarding", "order": 6 },
+    "pages": [
+        {
+            "text": "Every system-wide preference -- not app-specific ones, but computer-wide ones -- lives in one app: Settings. You'll find it in the app grid, or just search for it. Go ahead and open it now.",
+            "requires": "open-settings"
+        },
+        {
+            "text": "Down the left side is a list of categories: Wi-Fi and Network, Bluetooth, Displays, Sound, Users, and more, all the way down to About at the bottom for basic info about this computer."
+        },
+        {
+            "text": "You don't need to memorize what's in each one right now -- just know that if you're looking for a system-level setting, this is where to start looking."
+        },
+        {
+            "text": "We'll come back to a couple of these -- like connecting to Wi-Fi -- in more detail later. For now, just knowing where the app lives is enough."
+        }
+    ]
+}

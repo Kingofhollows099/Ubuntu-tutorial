@@ -1,0 +1,19 @@
+{
+    "id": "wrap-up",
+    "title": "You're Set",
+    "trigger": { "type": "onboarding", "order": 8 },
+    "pages": [
+        {
+            "text": "That's everything for now! You've got the basics: finding your way around, working with windows, the top bar, real files and folders, Settings, and installing apps."
+        },
+        {
+            "text": "One thing worth knowing before I go quiet for a while: right-click my compass icon in the top bar any time to pull up the full list of tutorials -- including this one -- with a mark showing what you've finished, what's in progress, and what you haven't tried yet."
+        },
+        {
+            "text": "So nothing's ever really lost. If something didn't quite stick, or you just want a refresher, it's one right-click away."
+        },
+        {
+            "text": "I'll pop up again on my own the first time you open a few specific apps -- your browser and the Terminal, especially -- with a quick tip for each. Otherwise, I'll stay out of your way.\n\nHave fun exploring -- you've got this."
+        }
+    ]
+}

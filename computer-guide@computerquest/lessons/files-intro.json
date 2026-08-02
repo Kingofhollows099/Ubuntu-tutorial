@@ -1,0 +1,36 @@
+{
+    "id": "files-intro",
+    "title": "A Real Filesystem",
+    "trigger": { "type": "onboarding", "order": 5 },
+    "advancesTo": "files-advanced",
+    "pages": [
+        {
+            "text": "Here's the other big shift from ChromeOS: files really live on this computer now, not automatically in the cloud. The Files app is where you'll see them."
+        },
+        {
+            "text": "Every file and folder you own lives inside your Home folder -- think of it as your own personal space on the computer. Files opens there by default. Go ahead and open the Files app now if it isn't open already.",
+            "requires": "open-files"
+        },
+        {
+            "text": "Inside Home you'll find folders like Documents, Downloads, and Pictures. These are real folders on the disk, not shortcuts to a Drive account -- anything you save into them stays right here on the computer."
+        },
+        {
+            "text": "That means when you download something in your browser, it lands in your actual Downloads folder -- you can go find it, move it, rename it, whatever you'd like."
+        },
+        {
+            "text": "You can drag and drop files between folders, just like you might expect. Click and hold a file, drag it into another folder's window or sidebar entry, and let go."
+        },
+        {
+            "text": "One important difference from Drive: nothing here backs itself up automatically. If you want your files backed up somewhere, that's something you'll want to set up on purpose -- I'll help you think through that another time."
+        },
+        {
+            "text": "You'll also start noticing letters after a dot in filenames, like report.pdf or photo.jpg -- that's the file extension. It tells the computer (and you) what kind of file it is and what app should open it."
+        },
+        {
+            "text": "A few common ones worth knowing:\n\nDocuments: .txt  .pdf  .docx  .odt\nImages: .jpg  .png  .gif  .svg\nAudio & video: .mp3  .wav  .mp4\nSpreadsheets: .csv  .xlsx\nArchives: .zip\nCode & web: .html  .py  .js\n\nOne handy fact: renaming a file's extension doesn't actually change what's inside it -- a photo doesn't become a document just because you renamed it photo.docx."
+        },
+        {
+            "text": "That covers the basics of how files work here. There's more worth knowing -- like the right-click menu, hidden files, and safely using a USB drive -- whenever you're ready for it."
+        }
+    ]
+}

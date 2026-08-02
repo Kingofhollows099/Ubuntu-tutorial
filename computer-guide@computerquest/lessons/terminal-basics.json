@@ -1,0 +1,31 @@
+{
+    "id": "terminal-basics",
+    "title": "The Terminal",
+    "trigger": { "type": "app-open", "appId": "org.gnome.Ptyxis.desktop" },
+    "pages": [
+        {
+            "text": "Hey, it's Nova! You've found the Terminal -- a way to control the computer by typing commands instead of clicking."
+        },
+        {
+            "text": "First things first: you didn't break anything by opening this. It's an optional, more advanced tool -- most people go their whole lives on this computer without needing it much. You can always just close it and go back to clicking around."
+        },
+        {
+            "text": "A few basics, if you're curious. Type pwd and press Enter -- it tells you which folder you're currently \"in.\""
+        },
+        {
+            "text": "Type ls and press Enter -- it lists what's inside the current folder, kind of like looking inside a folder in Files, just as text."
+        },
+        {
+            "text": "Type cd followed by a folder name (like cd Documents) to move into that folder. Type cd alone to jump back to your Home folder from anywhere."
+        },
+        {
+            "text": "Here's the important part: some commands start with the word sudo. That gives a command permission to change deep, important parts of the computer -- powerful, but also powerful enough to cause real problems if it's wrong."
+        },
+        {
+            "text": "Never type or paste a command you don't understand, especially one starting with sudo, just because a website told you to \"fix\" something. That's actually a common trick scammers use. If you're ever unsure whether a command is safe, it's always okay to ask before running it."
+        },
+        {
+            "text": "That's the honest basics. There's a lot more the Terminal can do, but you never have to learn it unless you want to -- and I'll be right here if you ever do."
+        }
+    ]
+}

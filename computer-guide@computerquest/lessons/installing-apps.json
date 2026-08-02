@@ -1,0 +1,23 @@
+{
+    "id": "installing-apps",
+    "title": "Installing Apps",
+    "trigger": { "type": "onboarding", "order": 7 },
+    "pages": [
+        {
+            "text": "Good news: installing new apps here works a lot like your Chromebook's app store. Look for the Software app in the app grid -- go ahead and open it now.",
+            "requires": "open-software"
+        },
+        {
+            "text": "Go ahead and search for whatever you're looking for, and click Install. That's genuinely most of it -- browsing, reading a bit about an app, and installing with one click."
+        },
+        {
+            "text": "Software also handles keeping your apps updated -- it'll show you what's got updates waiting, and you can install them all at once."
+        },
+        {
+            "text": "There's also a second, more advanced way to install things -- through the Terminal. You don't need it for most things, but if you ever open the Terminal app, I'll walk you through what it's for and how to use it safely."
+        },
+        {
+            "text": "For everyday use though, Software is all you need. Nice and familiar."
+        }
+    ]
+}

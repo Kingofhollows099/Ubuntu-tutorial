@@ -1,0 +1,27 @@
+{
+    "id": "scam-safety",
+    "title": "Spotting a Scam",
+    "pages": [
+        {
+            "text": "Scams online almost all rely on the same handful of tricks. Once you can recognize the pattern, they stop being scary and just look obvious."
+        },
+        {
+            "text": "If a window ever pops up saying your computer is infected, hacked, or \"at risk\" -- and tells you to call a phone number or download something right now -- that's fake. Real security warnings never work that way. Just close the window (or the whole browser) and move on."
+        },
+        {
+            "text": "Watch for urgency. \"Act now,\" \"your account will be deleted in 10 minutes,\" \"limited time\" -- pressure to act fast, before you have time to think, is one of the biggest tells of a scam. A real company is never in that much of a hurry."
+        },
+        {
+            "text": "If a website asks you to download a \"codec,\" \"driver,\" \"update,\" or \"player\" just to watch a video or read something -- don't. That's almost always malware wearing a costume. Legitimate video and articles don't require installing anything."
+        },
+        {
+            "text": "Before clicking a link, it's worth a glance at where it actually goes -- hovering over it (without clicking) usually shows the real address in the corner of the window. Misspelled or slightly-off domain names (like amaz0n.com) are a red flag."
+        },
+        {
+            "text": "One more good rule: no real company will ever call or email you asking for your password, or ask you to buy gift cards to pay them. If that happens, it's a scam, full stop."
+        },
+        {
+            "text": "You don't have to figure everything out alone. If something ever feels off and you're not sure, it's always okay to close it and ask before doing anything else -- that instinct alone will keep you safe from almost everything out there."
+        }
+    ]
+}

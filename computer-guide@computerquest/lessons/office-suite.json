@@ -1,0 +1,25 @@
+{
+    "id": "office-suite",
+    "title": "LibreOffice",
+    "trigger": { "type": "app-open", "appId": "libreoffice-startcenter.desktop" },
+    "pages": [
+        {
+            "text": "Hi, it's Nova! This is LibreOffice -- it's what opens document, spreadsheet, and presentation files here, instead of Google Docs, Sheets, and Slides."
+        },
+        {
+            "text": "It's actually a few different apps bundled together: Writer for documents, Calc for spreadsheets, and Impress for presentations. The Start Center you're looking at now is just the launcher that lets you jump into any of them."
+        },
+        {
+            "text": "One real difference from Google Docs: LibreOffice saves files to this computer, not automatically to the cloud. Remember from the Files lesson -- your work lives right here unless you deliberately set up a backup or upload it somewhere yourself."
+        },
+        {
+            "text": "It also works completely offline -- no internet needed to open, edit, or save anything, since nothing has to reach a server first."
+        },
+        {
+            "text": "When saving, you'll notice it defaults to its own formats (.odt for documents, .ods for spreadsheets). If you need to share a file with someone using Word or Excel, use \"Save As\" and pick .docx or .xlsx instead -- LibreOffice can read and write those formats too, just not by default."
+        },
+        {
+            "text": "That covers the basics -- open the app for whatever you're making, and the rest works pretty much like you'd expect."
+        }
+    ]
+}

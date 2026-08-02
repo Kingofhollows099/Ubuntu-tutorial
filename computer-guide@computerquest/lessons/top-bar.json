@@ -1,0 +1,23 @@
+{
+    "id": "top-bar",
+    "title": "The Top Bar",
+    "trigger": { "type": "onboarding", "order": 4 },
+    "pages": [
+        {
+            "text": "The strip along the very top of your screen always shows the date and time in the middle -- click it to open a full calendar."
+        },
+        {
+            "text": "On the right side of the top bar is Quick Settings -- click there for Wi-Fi, Bluetooth, volume, battery, and night light, all in one place. Give it a click now. It's the same idea as your Chromebook's quick settings tray, just in a new spot.",
+            "requires": "open-quick-settings"
+        },
+        {
+            "text": "Airplane mode lives there too, if you ever need to cut all wireless connections at once."
+        },
+        {
+            "text": "When something needs your attention -- an app update, a message, low battery -- a notification pops up from the top. Click the clock in the middle to see your recent notification history if you missed one."
+        },
+        {
+            "text": "That's the whole top bar: date and time in the middle, quick settings and notifications on the right. Simple, but you'll glance at it constantly."
+        }
+    ]
+}

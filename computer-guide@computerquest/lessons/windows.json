@@ -1,0 +1,29 @@
+{
+    "id": "windows",
+    "title": "Windows Aren't Tabs",
+    "trigger": { "type": "onboarding", "order": 3 },
+    "pages": [
+        {
+            "text": "Here's the biggest difference from your Chromebook: on ChromeOS, everything lived as a tab inside one browser window. Here, every app gets its own separate window, and you arrange them yourself."
+        },
+        {
+            "text": "You can even open the same app more than once -- two Files windows, two documents side by side, whatever you need. Each one is independent."
+        },
+        {
+            "text": "Click and drag a window's titlebar (the strip along the top) to move it anywhere on the screen."
+        },
+        {
+            "text": "Drag any edge or corner of a window to resize it. Want it full-screen instead? Drag the titlebar all the way to the top of the screen, or double-click the titlebar -- go ahead and try maximizing a window now.",
+            "requires": "maximize-window"
+        },
+        {
+            "text": "Want two windows side by side? Drag one window's titlebar to the left or right edge of the screen -- it'll snap to fill exactly half, ready for you to do the same with a second window on the other side."
+        },
+        {
+            "text": "Closing a window (the X in its titlebar) shuts the app down. Minimizing just tucks it out of sight -- it's still running, and you'll find it again in the overview or by clicking its icon."
+        },
+        {
+            "text": "One more essential: hold Alt and press Tab to flip quickly between your open windows without touching the mouse at all."
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "id": "desktop-basics",
+    "title": "Getting Around",
+    "trigger": { "type": "onboarding", "order": 2 },
+    "pages": [
+        {
+            "text": "Let's get you oriented. On your Chromebook, the shelf at the bottom was home base for everything. Here, that job is split between a few different things -- starting with the Activities overview."
+        },
+        {
+            "text": "Move your mouse all the way into the top-left corner of the screen, or press the Super key (aka the windows key) -- either one opens the Activities overview.",
+            "requires": "open-overview"
+        },
+        {
+            "text": "From the overview, you can see every open window at a glance and switch between them."
+        },
+        {
+            "text": "The fastest way to open anything, though: open the overview and just start typing the app's name. No need to go hunting through the grid for it."
+        },
+        {
+            "text": "The row of icons at the left of the screen is the dock -- your favorite and currently-running apps, one click away, kind of like your Chromebook's shelf."
+        },
+        {
+            "text": "That's the core loop: Super key (or top-left corner) to get around, type to search. You'll use this constantly, so it's worth it to get used to it."
+        }
+    ]
+}

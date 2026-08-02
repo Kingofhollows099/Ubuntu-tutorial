@@ -1,0 +1,24 @@
+{
+    "id": "files-advanced",
+    "title": "Files, Advanced",
+    "pages": [
+        {
+            "text": "A few more things about the Files app that are handy to know once the basics feel comfortable."
+        },
+        {
+            "text": "Right-click any file or empty space in a folder to get a context menu -- copy, rename, delete, compress into a zip, and more, all from one menu."
+        },
+        {
+            "text": "Some files are hidden by default -- usually configuration files apps use, not things you need to touch often. Press Ctrl+H to reveal them if you're ever curious, and again to hide them."
+        },
+        {
+            "text": "Deleting a file doesn't erase it right away -- it goes to the Trash first, which you'll find in the sidebar. You can restore something from there, or empty it permanently when you're sure."
+        },
+        {
+            "text": "Plug in a USB drive and it'll show up in the sidebar automatically. Before you physically unplug it, click the little eject icon next to its name -- that makes sure everything's safely finished writing to it first."
+        },
+        {
+            "text": "That's the advanced tour of Files. You'll pick the rest up naturally just by using it."
+        }
+    ]
+}
