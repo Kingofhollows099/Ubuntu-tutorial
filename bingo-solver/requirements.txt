@@ -1,5 +1,0 @@
-opencv-python-headless>=4.8
-numpy>=1.24
-pytesseract>=0.3.10
-# Optional: enables OS desktop notifications (falls back to console+bell without it).
-plyer>=2.1
