@@ -46,6 +46,32 @@ def test_grid_reader_recovers_most_numbers_correctly():
     assert correct >= 23
 
 
+def test_grid_reader_ignores_header_band_and_serial_number():
+    """Real bingo cards print a colored title band + a serial/catalog
+    number above the 5x5 grid (not just bare numbers on a blank card) —
+    the detector's grid-line extraction must crop past that."""
+    deck = synthetic.generate_deck(num_boards=1, boards_per_frame=1, seed=4, cell_size=120, header=True)
+    frame = deck.frames[0]
+    regions = BoardDetector().detect(frame)
+    assert len(regions) == 1
+    grid = GridReader().read_grid(regions[0].image)
+    assert grid is not None
+
+    truth = deck.grids[0]
+    correct = sum(1 for r in range(5) for c in range(5) if grid[r][c] == truth[r][c])
+    assert correct >= 23
+
+
+def test_multi_card_frame_with_headers_detects_and_reads_every_card():
+    deck = synthetic.generate_deck(num_boards=4, boards_per_frame=4, seed=5, cell_size=100, header=True)
+    frame = deck.frames[0]
+    regions = BoardDetector().detect(frame)
+    assert len(regions) == 4
+    reader = GridReader()
+    readable = sum(1 for region in regions if reader.read_grid(region.image) is not None)
+    assert readable == 4
+
+
 def test_full_pipeline_multiple_boards_scan_and_call_to_bingo():
     camera = SimulatedCamera.from_synthetic(
         num_boards=6, boards_per_frame=3, seed=7, cell_size=110

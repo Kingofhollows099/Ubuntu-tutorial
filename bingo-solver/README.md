@@ -29,12 +29,13 @@ called.
 camera frame (1+ physical cards in view)
         │
         ▼
-BoardDetector      finds each card's grid as a quadrilateral, perspective-
-(OpenCV)           warps it to a flat top-down square
+BoardDetector      finds each card as a quadrilateral, perspective-warps it
+(OpenCV)           flat, then locates the card's own printed grid lines to
+                   crop past any header band/serial number above the numbers
         │
         ▼
-GridReader + OCR   slices the square into 25 cells, reads each cell's
-(Tesseract)        number, validates it against its B/I/N/G/O column range
+GridReader + OCR   slices the grid into 25 cells, reads each cell's number,
+(Tesseract)        validates it against its B/I/N/G/O column range
         │
         ▼
 BoardTracker       fingerprints the card by its 24 numbers so re-scanning
@@ -116,6 +117,7 @@ smoke test.
 | `--seed N` | random | Seed for synthetic card generation |
 | `--max-boards N` | `50` | Cap on simultaneously tracked boards |
 | `--win-pattern NAME` | `any-line` | Starting win condition |
+| `--sim-no-header` | off | Generate plain header-less synthetic cards instead of the default cards with a colored title band + serial number (matching real printed cards) |
 
 ## Project layout
 
@@ -150,9 +152,20 @@ against procedurally generated card images (skipped automatically if the
 ## Notes on real-world use
 
 - `BoardDetector` locks onto the largest clean quadrilateral per card in
-  frame, which works best when each card's printed grid fills most of the
-  card (typical for standard bingo cards) and the cards are laid on a
-  contrasting background with good, even lighting.
+  frame, which works best when cards are physically separated (visible
+  background between them) and laid out with good, even lighting. It
+  currently does not attempt to segment cards printed edge-to-edge on an
+  uncut sheet with no gap between them.
+- Real printed cards typically have a colored title band ("B I N G O") plus
+  a small serial/catalog number sitting above the actual 5x5 numbers grid,
+  rather than the numbers grid being the whole card. `vision/grid_lines.py`
+  handles this: it locates the card's own printed grid lines (via
+  directional morphological line extraction, finding the run of lines that
+  repeats at a consistent spacing) and crops to just that, so the header
+  and serial number are automatically excluded before OCR — regardless of
+  header color or exact proportions. A header-less card falls back to
+  using the whole detected region, so both styles work unmodified. Set
+  `--sim-no-header` to develop/test against plain cards instead.
 - OCR results are validated against each column's expected number range
   (B: 1-15, I: 16-30, N: 31-45, G: 46-60, O: 61-75) and rejected if they
   fall outside it, since a genuine misread is far more likely than a card
@@ -160,3 +173,10 @@ against procedurally generated card images (skipped automatically if the
 - A card is considered "the same board" across scans once at least 20 of
   its 24 numbers match a previously seen fingerprint, tolerating the
   occasional OCR slip without minting a duplicate ID.
+- Detection is tuned and verified against clean, procedurally rendered
+  card images (including simulated header bands/serial numbers). Real
+  photographs will have lighting, blur, and angle variation this hasn't
+  been tuned against — if the grid isn't detected reliably in practice,
+  the first things to try are better/more even lighting, holding the
+  camera more square to the card, and adjusting `BoardDetector`'s
+  `min_area_ratio` / `approx_epsilon` for your camera's framing.

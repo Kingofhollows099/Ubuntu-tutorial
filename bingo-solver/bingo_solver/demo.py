@@ -19,7 +19,7 @@ from .vision.grid_reader import GridReader
 
 def run(num_boards: int = 8, boards_per_frame: int = 3, seed: int = 42) -> None:
     camera = SimulatedCamera.from_synthetic(
-        num_boards=num_boards, boards_per_frame=boards_per_frame, seed=seed
+        num_boards=num_boards, boards_per_frame=boards_per_frame, seed=seed, header=True
     )
     tracker = BoardTracker(BoardDetector(), GridReader(), max_boards=50)
     call_engine = CallEngine(tracker, active_patterns=patterns.PATTERN_GROUPS["any-line"])

@@ -13,11 +13,13 @@ from dataclasses import dataclass
 import cv2
 import numpy as np
 
+from . import grid_lines
+
 
 @dataclass
 class DetectedRegion:
-    image: np.ndarray  # warped, top-down, square BGR image of one card's grid
-    corners: np.ndarray  # the 4 source-frame corners that were warped
+    image: np.ndarray  # warped, top-down, square BGR image of just the 5x5 number grid
+    corners: np.ndarray  # the 4 source-frame corners of the whole card that were warped
 
 
 class BoardDetector:
@@ -60,7 +62,12 @@ class BoardDetector:
         for _, corners in candidates:
             ordered = self._order_corners(corners)
             warped = self._warp(frame, ordered)
-            regions.append(DetectedRegion(image=warped, corners=ordered))
+            # The detected quad is the whole card, which on real bingo cards
+            # includes a header band (title + serial number) above the 5x5
+            # number grid. Locate the grid's own printed lines and crop to
+            # just that — this also cleanly no-ops for a header-less card.
+            grid_image = grid_lines.extract_grid(warped, output_size=self.output_size)
+            regions.append(DetectedRegion(image=grid_image, corners=ordered))
         return regions
 
     def _drop_nested(self, candidates):
@@ -81,13 +88,25 @@ class BoardDetector:
         return kept
 
     def _warp(self, frame: np.ndarray, ordered_corners: np.ndarray) -> np.ndarray:
-        size = self.output_size
+        """Perspective-warp the card to a flat top-down rectangle, preserving
+        its true aspect ratio (a card with a header band above the grid is
+        taller than it is wide — forcing it square would distort the grid)."""
+        top_left, top_right, bottom_right, bottom_left = ordered_corners
+        measured_width = max(
+            np.linalg.norm(top_right - top_left), np.linalg.norm(bottom_right - bottom_left)
+        )
+        measured_height = max(
+            np.linalg.norm(bottom_left - top_left), np.linalg.norm(bottom_right - top_right)
+        )
+        out_w = self.output_size
+        out_h = int(round(out_w * measured_height / measured_width)) if measured_width > 0 else out_w
+        out_h = max(out_h, 1)
         dst = np.array(
-            [[0, 0], [size - 1, 0], [size - 1, size - 1], [0, size - 1]],
+            [[0, 0], [out_w - 1, 0], [out_w - 1, out_h - 1], [0, out_h - 1]],
             dtype=np.float32,
         )
         matrix = cv2.getPerspectiveTransform(ordered_corners, dst)
-        return cv2.warpPerspective(frame, matrix, (size, size))
+        return cv2.warpPerspective(frame, matrix, (out_w, out_h))
 
     @staticmethod
     def _order_corners(pts: np.ndarray) -> np.ndarray:

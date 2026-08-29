@@ -197,6 +197,7 @@ def build_camera(args: argparse.Namespace):
         boards_per_frame=args.sim_boards_per_frame,
         seed=args.seed,
         cell_size=args.sim_cell_size,
+        header=not args.sim_no_header,
     )
 
 
@@ -217,6 +218,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="How many cards appear together in each simulated camera frame",
     )
     parser.add_argument("--sim-cell-size", type=int, default=90, help="Pixel size of each synthetic cell")
+    parser.add_argument(
+        "--sim-no-header",
+        action="store_true",
+        help="Generate plain header-less synthetic cards instead of the default cards with a "
+        "colored title band + serial number, matching real printed bingo cards",
+    )
     parser.add_argument("--seed", type=int, default=None, help="Random seed for synthetic card generation")
     parser.add_argument("--max-boards", type=int, default=50, help="Maximum number of boards to track at once")
     parser.add_argument(

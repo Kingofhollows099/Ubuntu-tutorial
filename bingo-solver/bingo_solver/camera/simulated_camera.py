@@ -42,9 +42,14 @@ class SimulatedCamera:
         seed: int | None = None,
         cell_size: int = 100,
         loop: bool = False,
+        header: bool = False,
     ) -> "SimulatedCamera":
         deck = synthetic.generate_deck(
-            num_boards=num_boards, boards_per_frame=boards_per_frame, seed=seed, cell_size=cell_size
+            num_boards=num_boards,
+            boards_per_frame=boards_per_frame,
+            seed=seed,
+            cell_size=cell_size,
+            header=header,
         )
         cam = cls(frames=deck.frames, loop=loop)
         cam.ground_truth_grids = deck.grids
